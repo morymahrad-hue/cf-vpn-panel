@@ -1,0 +1,10 @@
+node_modules/
+.wrangler/
+.dev.vars
+.env
+.DS_Store
+*.log
+coverage/
+dist/*
+!dist/worker.js
+test-results/
